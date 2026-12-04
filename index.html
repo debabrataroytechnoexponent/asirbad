@@ -4595,9 +4595,9 @@
         document.getElementById("venueMapCard").href = CONFIG.venue.mapsLink;
         document.getElementById("directionsBtn").href = CONFIG.venue.mapsLink;
 
-        // Closing
-        document.getElementById("closingFamilies").innerHTML =
-          `শুভেচ্ছান্তে:<br>${c.groomFather} ও ${c.groomMother} পরিবার<br>এবং ${c.brideFather} ও ${c.brideMother} পরিবার`;
+        // Closing (uses HTML content in #closingFamilies directly)
+        // document.getElementById("closingFamilies").innerHTML =
+        //   `শুভেচ্ছান্তে:<br>${c.groomFather} ও ${c.groomMother} পরিবার<br>এবং ${c.brideFather} ও ${c.brideMother} পরিবার`;
 
         // Google Calendar link
         const gcalTitle = encodeURIComponent(
